@@ -1,6 +1,7 @@
 brew "git"
 brew "git-lfs"
 brew "gh"
+brew "codeberg-cli"
 brew "zsh"
 brew "dotbot"
 brew "node"
@@ -58,6 +59,7 @@ brew "asmvik/formulae/yabai", args: ["HEAD"]
 brew "asmvik/formulae/skhd"
 
 cask "lulu"
+cask "puremac"
 
 cask "spotify"
 cask "bitwarden"

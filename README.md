@@ -126,7 +126,7 @@ the Brewfile installs. After updating yabai, refresh the binary hash in
 signs HEAD builds ad hoc, macOS may also require you to remove and add yabai
 again in Privacy & Security → Accessibility.
 
-On macOS 27.0.1 build 26A434, upstream yabai HEAD cannot load its scripting
+On macOS 27.2.1 build 26B131, upstream yabai HEAD cannot load its scripting
 addition, so Space creation, movement, and some focus commands fail. Run
 `./scripts/install-yabai-macos27` for the temporary workaround. It checks the
 Dock binary, builds a pinned [macOS 27 fork](https://github.com/AhsanFazal/yabai),

@@ -68,5 +68,6 @@ cask "bruno"
 cask "intellij-idea-ce"
 cask "obsidian"
 cask "visual-studio-code"
+cask "bambu-studio"
 
 cask "claude-code"

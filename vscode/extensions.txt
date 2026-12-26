@@ -21,3 +21,4 @@ jetbrains.kotlin-server
 rnoro.vscode-ktlint-formatter
 
 ms-azuretools.vscode-containers
+hashicorp.terraform
